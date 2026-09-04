@@ -1,0 +1,157 @@
+# 👋 Hey, I'm a Full-Stack Developer
+
+### Web Developer • FiveM Developer • Discord Developer
+
+I'm a developer focused on building **modern web applications, scalable backends, FiveM resources, and Discord systems**.
+
+I enjoy turning ideas into clean, reliable, and maintainable software — from frontend interfaces to backend APIs, databases, game-server systems, and Discord bots.
+
+---
+
+## 🚀 About Me
+
+- 💻 Full-Stack Web Developer
+- 🎮 FiveM Developer
+- 🤖 Discord Developer
+- ⚡ JavaScript & TypeScript enthusiast
+- 🛠️ Backend & API development
+- 🗄️ Database design & management
+- 🔧 Always learning and experimenting with new technologies
+
+---
+
+## 🧠 Tech Stack
+
+### 🌐 Web Development
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### ⚙️ Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+
+### 🎮 FiveM
+
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+Experienced in developing and maintaining **FiveM resources, server systems, gameplay mechanics, integrations, and custom scripts**.
+
+### 🤖 Discord
+
+![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+
+Building Discord bots, automation systems, moderation tools, integrations, and custom Discord-based services.
+
+### 🗄️ Databases
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+- MySQL
+- MongoDB
+- MariaDB
+- Database architecture
+- Queries & optimization
+- Data modeling
+
+---
+
+## 🛠️ What I Build
+
+### 🌐 Web Applications
+Modern and responsive websites with scalable backend architectures and API integrations.
+
+### 🎮 FiveM Systems
+Custom FiveM resources, server systems, gameplay features, and Lua/C++ integrations.
+
+### 🤖 Discord Systems
+Advanced Discord bots, automation, moderation, ticket systems, logging, and external API integrations.
+
+### 🔌 APIs & Backend
+REST APIs, authentication systems, database integrations, and scalable Node.js services.
+
+---
+
+## 📚 Languages & Technologies
+
+```text
+JavaScript   ████████████████████
+TypeScript   ███████████████████
+Node.js      ███████████████████
+Lua          █████████████████
+HTML         █████████████████
+CSS          ████████████████
+C++          █████████████
+SQL          █████████████████
+```
+
+---
+
+## 📊 GitHub
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=github-dark&hide_border=true" />
+
+</div>
+
+---
+
+## 🔥 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true" />
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+```text
+▸ Building scalable web applications
+▸ Developing advanced FiveM systems
+▸ Creating powerful Discord bots
+▸ Improving backend architecture
+▸ Database optimization
+▸ Learning and exploring new technologies
+```
+
+---
+
+## 💡 Development Philosophy
+
+> **Clean code. Strong architecture. Reliable systems.**
+
+I care about writing software that is not only functional, but also **maintainable, scalable, and easy to understand**.
+
+---
+
+## 📫 Connect With Me
+
+<div align="center">
+
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](YOUR_DISCORD)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💻 Code • Build • Improve • Repeat
+
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=for-the-badge)
+
+</div>
