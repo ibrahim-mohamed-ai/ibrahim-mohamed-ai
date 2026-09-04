@@ -113,7 +113,7 @@ SQL          ██████████████████
 ## 🏆 GitHub Trophies
 
   <p align="center">
-    <img src="https://github-profile-trophy-ahmed.vercel.app/?username=brahim-mohamed-ai&theme=onestar&no-bg=true&no-frame=true&row=1&column=7">
+    <img src="https://github-profile-trophy-ahmed.vercel.app/?username=ibrahim-mohamed-ai&theme=onestar&no-bg=true&no-frame=true&row=1&column=7">
   </p>
 
 ---
@@ -121,7 +121,7 @@ SQL          ██████████████████
 ## 🔥 Contribution Graph
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/brahim-mohamed-ai/brahim-mohamed-ai/output/github-contribution-grid-snake-dark.svg" alt="Snake animation">
+  <img src="https://raw.githubusercontent.com/ibrahim-mohamed-ai/ibrahim-mohamed-ai/output/github-contribution-grid-snake-dark.svg" alt="Snake animation">
 </p>
 
 ---
