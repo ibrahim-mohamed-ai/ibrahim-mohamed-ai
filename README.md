@@ -1,4 +1,4 @@
-# 👋 Hey, I'm a Full-Stack Developer
+# 👋 Hey, I'm Ibrahim Mohamed - Full-Stack Developer
 
 ### Web Developer • FiveM Developer • Discord Developer
 
@@ -102,7 +102,7 @@ SQL          ██████████████████
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ibrahim-mohamed-ai&show_icons=true&theme=github_dark&hide_border=true" />
+<!-- <img src="https://github-readme-stats.vercel.app/api?username=ibrahim-mohamed-ai&show_icons=true&theme=github_dark&hide_border=true" /> -->
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ibrahim-mohamed-ai&theme=github-dark&hide_border=true" />
 
@@ -110,13 +110,19 @@ SQL          ██████████████████
 
 ---
 
+## 🏆 GitHub Trophies
+
+  <p align="center">
+    <img src="https://github-profile-trophy-ahmed.vercel.app/?username=brahim-mohamed-ai&theme=onestar&no-bg=true&no-frame=true&row=1&column=7">
+  </p>
+
+---
+
 ## 🔥 Contribution Graph
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahim-mohamed-ai&theme=github-compact&hide_border=true" />
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/brahim-mohamed-ai/brahim-mohamed-ai/output/github-contribution-grid-snake-dark.svg" alt="Snake animation">
+</p>
 
 ---
 
