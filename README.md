@@ -28,18 +28,18 @@ I enjoy turning ideas into clean, reliable, and maintainable software — from f
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React.js](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 
 ### ⚙️ Backend
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 
 ### 🎮 FiveM
 
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 Experienced in developing and maintaining **FiveM resources, server systems, gameplay mechanics, integrations, and custom scripts**.
 
@@ -60,6 +60,10 @@ Building Discord bots, automation systems, moderation tools, integrations, and c
 - Database architecture
 - Queries & optimization
 - Data modeling
+
+### Other
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ---
 
@@ -85,11 +89,11 @@ REST APIs, authentication systems, database integrations, and scalable Node.js s
 JavaScript   ████████████████████
 TypeScript   ███████████████████
 Node.js      ███████████████████
-Lua          █████████████████
-HTML         █████████████████
-CSS          ████████████████
-C++          █████████████
-SQL          █████████████████
+Lua          ██████████████████
+HTML         ████████████████████
+CSS          ████████████████████
+C++          ███████████████
+SQL          ██████████████████
 ```
 
 ---
@@ -98,9 +102,9 @@ SQL          █████████████████
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=ibrahim-mohamed-ai&show_icons=true&theme=github_dark&hide_border=true" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=github-dark&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ibrahim-mohamed-ai&theme=github-dark&hide_border=true" />
 
 </div>
 
@@ -110,7 +114,7 @@ SQL          █████████████████
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahim-mohamed-ai&theme=github-compact&hide_border=true" />
 
 </div>
 
@@ -141,8 +145,8 @@ I care about writing software that is not only functional, but also **maintainab
 
 <div align="center">
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](YOUR_DISCORD)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1147162827220602900)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ibrahim-mohamed-ai)
 
 </div>
 
@@ -152,6 +156,6 @@ I care about writing software that is not only functional, but also **maintainab
 
 ### 💻 Code • Build • Improve • Repeat
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=ibrahim-mohamed-ai&color=blueviolet&style=for-the-badge)
 
 </div>
