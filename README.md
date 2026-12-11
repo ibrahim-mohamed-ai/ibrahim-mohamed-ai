@@ -40,6 +40,8 @@ I enjoy turning ideas into clean, reliable, and maintainable software — from f
 ### 🎮 FiveM
 
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![QBCore](https://img.shields.io/badge/QBCore-2B2D42?style=for-the-badge&logo=lua&logoColor=white)
+![Qbox](https://img.shields.io/badge/Qbox_Core-5865F2?style=for-the-badge&logo=lua&logoColor=white)
 
 Experienced in developing and maintaining **FiveM resources, server systems, gameplay mechanics, integrations, and custom scripts**.
 
@@ -52,11 +54,14 @@ Building Discord bots, automation systems, moderation tools, integrations, and c
 ### 🗄️ Databases
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 - MySQL
-- MongoDB
 - MariaDB
+- PostgreSQL
+- MongoDB
 - Database architecture
 - Queries & optimization
 - Data modeling
