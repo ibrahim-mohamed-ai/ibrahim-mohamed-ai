@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Ibrahim Mohamed - Full-Stack Developer
+# 👋 Hey, I'm Ibrahim Mohamed - Software Developer
 
 ### Web Developer • FiveM Developer • Discord Developer
 
